@@ -9,6 +9,10 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://vicegax.com/apps/Dynamic</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://vicegax.com/apps/Eraser</loc>
     <priority>0.6</priority>
   </url>
@@ -29,10 +33,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://vicegax.com/apps/Track</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://vicegax.com/apps/Un</loc>
     <priority>0.6</priority>
   </url>
@@ -42,6 +42,10 @@
   </url>
   <url>
     <loc>https://vicegax.com/apps/Wikimind</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vicegax.com/testing/alerts</loc>
     <priority>0.6</priority>
   </url>
 </urlset>
